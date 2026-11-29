@@ -3,3 +3,9 @@ $(".header__button").on ("click", () => {
     $("body").toggleClass("dark-theme");
 
 })
+
+$(".footer__btn").on ("click", () => {
+    $("body").toggleClass("dark-theme");
+    
+    $(".footer__btn").toggleClass("btn-transform");
+})
